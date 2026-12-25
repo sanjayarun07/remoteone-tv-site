@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://sanjayarun07.github.io/remoteone-tv-site/sitemap.xml
