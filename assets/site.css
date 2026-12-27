@@ -1,4 +1,4 @@
-/* RemoteOne TV site. Colours, radii and the Outfit face come from the app's theme (src/theme.ts). */
+/* Remotella site. Colours, radii and the Outfit face come from the app's theme (src/theme.ts). */
 @font-face { font-family: Outfit; font-weight: 600; font-display: swap; src: url(Outfit_600SemiBold.ttf) format("truetype"); }
 @font-face { font-family: Outfit; font-weight: 700; font-display: swap; src: url(Outfit_700Bold.ttf) format("truetype"); }
 

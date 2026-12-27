@@ -1,4 +1,4 @@
-# RemoteOne TV
+# Remotella
 
 A TV remote for iPhone that controls your television over home Wi-Fi. No account, no ads, no tracking, and
 the whole remote is free.
@@ -24,5 +24,5 @@ is in beta.
 
 [Privacy policy](https://sanjayarun07.github.io/remoteone-tv-site/privacy/)
 
-This repository holds the public website only. RemoteOne TV is an independent app and is not affiliated
+This repository holds the public website only. Remotella is an independent app and is not affiliated
 with or endorsed by Sony, Google, Roku, LG, Samsung or Amazon.
