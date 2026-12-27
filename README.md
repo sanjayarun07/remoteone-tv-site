@@ -5,13 +5,12 @@ the whole remote is free.
 
 **Site:** https://sanjayarun07.github.io/remoteone-tv-site/
 
-Built for Sony BRAVIA and other Android TV or Google TV sets. Roku, LG webOS, Samsung and Fire TV support
+Built for Sony BRAVIA and other Android TV or Google TV sets. LG webOS, Samsung and Fire TV support
 is in beta.
 
 ## Pages
 
 - [Sony BRAVIA remote](https://sanjayarun07.github.io/remoteone-tv-site/sony-bravia-remote/)
-- [Roku remote](https://sanjayarun07.github.io/remoteone-tv-site/roku-remote/)
 - [LG TV remote](https://sanjayarun07.github.io/remoteone-tv-site/lg-tv-remote/)
 - [Samsung TV remote](https://sanjayarun07.github.io/remoteone-tv-site/samsung-tv-remote/)
 - [Fire TV remote](https://sanjayarun07.github.io/remoteone-tv-site/fire-tv-remote/)
@@ -25,4 +24,4 @@ is in beta.
 [Privacy policy](https://sanjayarun07.github.io/remoteone-tv-site/privacy/)
 
 This repository holds the public website only. Remotella is an independent app and is not affiliated
-with or endorsed by Sony, Google, Roku, LG, Samsung or Amazon.
+with or endorsed by Sony, Google, LG, Samsung or Amazon.
